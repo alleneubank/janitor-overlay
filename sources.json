@@ -1,0 +1,29 @@
+{
+  "version": "0.2.3",
+  "platforms": {
+    "aarch64-darwin": {
+      "url": "https://github.com/alleneubank/janitor/releases/download/v0.2.3/janitor-0.2.3-macos-arm64.zip",
+      "hash": "sha256-L7YQCiWNi6uEj9aOnpwITS253d4U/6lfm5WAv34SJaY=",
+      "format": "zip",
+      "archiveRoot": "janitor-0.2.3-macos-arm64"
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/alleneubank/janitor/releases/download/v0.2.3/janitor-0.2.3-macos-x86_64.zip",
+      "hash": "sha256-ozFy+ntAxC0Zx7wEEMUbSHgZynACi6Y/XcYNmVETgBw=",
+      "format": "zip",
+      "archiveRoot": "janitor-0.2.3-macos-x86_64"
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/alleneubank/janitor/releases/download/v0.2.3/janitor-0.2.3-linux-aarch64.tar.gz",
+      "hash": "sha256-QxbLqZoyhjlO7m8xBmToqJ8jikETS9opTug7xswI6Cs=",
+      "format": "tar.gz",
+      "archiveRoot": "janitor-0.2.3-linux-aarch64"
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/alleneubank/janitor/releases/download/v0.2.3/janitor-0.2.3-linux-x86_64.tar.gz",
+      "hash": "sha256-y1LIIMsgG7d3ucyF/ewsIO7tR0tewJBfLMBt9p0PAus=",
+      "format": "tar.gz",
+      "archiveRoot": "janitor-0.2.3-linux-x86_64"
+    }
+  }
+}
