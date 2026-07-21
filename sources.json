@@ -1,29 +1,29 @@
 {
-  "version": "0.2.3",
+  "version": "0.3.0",
   "platforms": {
     "aarch64-darwin": {
-      "url": "https://github.com/alleneubank/janitor/releases/download/v0.2.3/janitor-0.2.3-macos-arm64.zip",
-      "hash": "sha256-L7YQCiWNi6uEj9aOnpwITS253d4U/6lfm5WAv34SJaY=",
+      "url": "https://github.com/alleneubank/janitor/releases/download/v0.3.0/janitor-0.3.0-macos-arm64.zip",
+      "hash": "sha256-4/GqLXtaGW6fUME8+G+uWG3KzHNcaPuBlCP/KYGm1qk=",
       "format": "zip",
-      "archiveRoot": "janitor-0.2.3-macos-arm64"
+      "archiveRoot": "janitor-0.3.0-macos-arm64"
     },
     "x86_64-darwin": {
-      "url": "https://github.com/alleneubank/janitor/releases/download/v0.2.3/janitor-0.2.3-macos-x86_64.zip",
-      "hash": "sha256-ozFy+ntAxC0Zx7wEEMUbSHgZynACi6Y/XcYNmVETgBw=",
+      "url": "https://github.com/alleneubank/janitor/releases/download/v0.3.0/janitor-0.3.0-macos-x86_64.zip",
+      "hash": "sha256-3Tb4NTz0phd4m0GSI8rUNzZ9xyF5raZjymkMCUAJfRc=",
       "format": "zip",
-      "archiveRoot": "janitor-0.2.3-macos-x86_64"
+      "archiveRoot": "janitor-0.3.0-macos-x86_64"
     },
     "aarch64-linux": {
-      "url": "https://github.com/alleneubank/janitor/releases/download/v0.2.3/janitor-0.2.3-linux-aarch64.tar.gz",
-      "hash": "sha256-QxbLqZoyhjlO7m8xBmToqJ8jikETS9opTug7xswI6Cs=",
+      "url": "https://github.com/alleneubank/janitor/releases/download/v0.3.0/janitor-0.3.0-linux-aarch64.tar.gz",
+      "hash": "sha256-AMOJGouUQZT34ow009qFbSW5hz/+6iZBzgby3ic1q2Q=",
       "format": "tar.gz",
-      "archiveRoot": "janitor-0.2.3-linux-aarch64"
+      "archiveRoot": "janitor-0.3.0-linux-aarch64"
     },
     "x86_64-linux": {
-      "url": "https://github.com/alleneubank/janitor/releases/download/v0.2.3/janitor-0.2.3-linux-x86_64.tar.gz",
-      "hash": "sha256-y1LIIMsgG7d3ucyF/ewsIO7tR0tewJBfLMBt9p0PAus=",
+      "url": "https://github.com/alleneubank/janitor/releases/download/v0.3.0/janitor-0.3.0-linux-x86_64.tar.gz",
+      "hash": "sha256-JcX7pWRwu3brs0Z/zvZcbLKaopnLAmvyl1w/8l4iW4g=",
       "format": "tar.gz",
-      "archiveRoot": "janitor-0.2.3-linux-x86_64"
+      "archiveRoot": "janitor-0.3.0-linux-x86_64"
     }
   }
 }
